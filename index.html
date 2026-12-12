@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DIGIX CLUB — نادي الرقمنة والتصميم الغرافيكي | UNIPRO</title>
+  <link rel="icon" type="image/png" href="digix-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -111,7 +112,13 @@
       justify-content: center;
       box-shadow: 0 6px 18px rgba(34, 211, 238, 0.28);
     }
-
+  .brand-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: inherit;
+}
     .brand-title {
       font-weight: 900;
       font-size: 1.14rem;
@@ -647,7 +654,9 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <div class="brand-logo">DX</div>
+      <div class="brand-logo">
+  <img src="digix-logo.png" alt="DIGIX CLUB" />
+</div>
         <div>
           <div class="brand-title">DIGIX CLUB</div>
           <div class="brand-sub" data-i18n="brandSub">نادي الرقمنة والتصميم الغرافيكي — UNIPRO</div>
